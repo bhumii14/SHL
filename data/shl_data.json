@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Java 8 (New)",
+        "url": "https://www.shl.com/solutions/products/product-catalog/view/java-8-new/",
+        "skills": "Java programming",
+        "test_type": "Technical"
+    },
+    {
+        "name": "Core Java (Entry Level)",
+        "url": "https://www.shl.com/solutions/products/product-catalog/view/core-java-entry-level/",
+        "skills": "Core Java",
+        "test_type": "Technical"
+    },
+    {
+        "name": "Python",
+        "url": "https://www.shl.com/solutions/products/product-catalog/view/python/",
+        "skills": "Python programming",
+        "test_type": "Technical"
+    },
+    {
+        "name": "SQL Server",
+        "url": "https://www.shl.com/solutions/products/product-catalog/view/sql-server/",
+        "skills": "Database SQL",
+        "test_type": "Technical"
+    },
+    {
+        "name": "OPQ32r",
+        "url": "https://www.shl.com/solutions/products/product-catalog/view/opq32r/",
+        "skills": "Personality",
+        "test_type": "Behavioral"
+    },
+    {
+        "name": "Verify Interactive G+",
+        "url": "https://www.shl.com/solutions/products/product-catalog/view/verify-interactive-g-plus/",
+        "skills": "Cognitive ability",
+        "test_type": "Cognitive"
+    },
+    {
+        "name": "JavaScript",
+        "url": "https://www.shl.com/solutions/products/product-catalog/view/javascript/",
+        "skills": "JavaScript programming",
+        "test_type": "Technical"
+    },
+    {
+        "name": "Leadership Assessment",
+        "url": "https://www.shl.com/solutions/products/product-catalog/view/leadership-assessment/",
+        "skills": "Leadership",
+        "test_type": "Behavioral"
+    }
+]
